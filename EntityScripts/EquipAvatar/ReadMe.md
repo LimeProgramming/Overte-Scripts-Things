@@ -1,0 +1,1 @@
+Various click to equip avatar scripts
