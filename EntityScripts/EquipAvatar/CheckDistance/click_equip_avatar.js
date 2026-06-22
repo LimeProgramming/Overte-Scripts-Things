@@ -65,8 +65,8 @@
 						const confirmed = Window.confirm("Would you like to change into this avatar?");
 						
 						if (confirmed) {
-							MyAvatar.skeletonModelURL = url;
-							MyAvatar.useFullAvatarURL(this.targetAvatarUrl);
+							//MyAvatar.skeletonModelURL = url;
+							MyAvatar.useFullAvatarURL(url);
 						}
 					}
 				} catch (e) {
